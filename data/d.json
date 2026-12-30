@@ -216,6 +216,7 @@
 {"id":"divisor.mathematics","en":"divisor","ur":"قاسم","fields":["Mathematics"],"note":"The number that divides.","by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-12-30T14:04:52.000Z"},
 {"id":"dna.mathematics","en":"DNA","ur":"ڈی این اے","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"domain.mathematics","en":"domain","ur":"ساحہ","fields":["Mathematics"],"note":"Of a function.","by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-12-30T14:04:52.000Z"},
+{"id":"domain-of-discourse.mathematics","en":"domain of discourse","ur":"دائرہ","fields":["Mathematics"],"note":"Logic: the things a quantifier ranges over.","by":"aasem","added":"2026-12-30T14:15:56.000Z","updated":"2026-12-30T14:15:56.000Z"},
 {"id":"dominant.mathematics","en":"dominant","ur":"غالب","fields":["Mathematics"],"note":"e.g. the dominant TE₁₁ mode.","by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-12-30T14:04:52.000Z"},
 {"id":"don-t-care-state.mathematics","en":"don't-care state","ur":"غیر استعمال شدہ حالت","fields":["Mathematics"],"note":"Plural: غیر استعمال شدہ حالات","by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-11-10T09:51:14.679Z"},
 {"id":"dopant.mathematics","en":"dopant","ur":"ملاوٹ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
