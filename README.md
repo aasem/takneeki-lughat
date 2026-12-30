@@ -9,7 +9,7 @@ A collective volunteer project: an open **English → Urdu dictionary of scienti
 
 - Search in English or Urdu (Nastaliq or Naskh display), filter by field, browse A–Z
 - Light, dark or automatic theme
-- ⚑ Flag any term for changes (contributors); choose "Flagged" in the field filter to see the list
+- ⚑ A flag marks a term with two Urdu alternatives, written `A / B`, where one still has to be chosen; choose "Flagged" in the field filter to see the list
 - Add or correct terms from a phone or a laptop
 - Strong duplicate protection (see below)
 - No server, no database, no hosting cost: the dictionary is plain JSON in this repo, served by GitHub Pages, with full Git history of who changed what
@@ -79,6 +79,12 @@ About 2,900 terms were imported from the team spreadsheet `english_to_urdu_words
 ### Quantum mechanics word list (November 2026)
 
 788 further terms were imported from `english_to_urdu_wordsQuantumMechanics_OLD.ods` (sheet *words*), tagged **Physics**. Terms already in the dictionary were not added again; where this older sheet gave a different Urdu rendering, the existing Urdu was kept.
+
+### Clean-up (December 2026)
+
+Every letter was gone through once. Everyday words, place names, people's names and long example sentences were removed. Wrong renderings were corrected and notes were shortened to plurals, short definitions and the Pakistani matric textbook term where it differs. About 700 terms used in the riyazi mathematics books were added. All old flags were removed; a term is now flagged only when its Urdu field holds two alternatives.
+
+Conventions kept throughout: a series is سلسلہ and a sequence is تسلسل; a set is سیٹ; an ion is آئن; absorption is انجذاب; a derivative is مشتق (with تفرق flagged as the alternative); integral and integration keep تکمل with تکامل flagged as the alternative.
 
 ## Licence
 
