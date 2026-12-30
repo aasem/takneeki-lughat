@@ -213,7 +213,7 @@
 {"id":"approximation.mathematics","en":"approximation","ur":"تخمینہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T13:58:33.000Z"},
 {"id":"approximation-error.mathematics","en":"approximation error","ur":"خللِ تخمین","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:37:57.758Z","updated":"2026-11-10T09:37:57.758Z"},
 {"id":"approximation-polynomial.mathematics","en":"approximation polynomial","ur":"تخمینی کثیر رکنی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T13:58:33.000Z"},
-{"id":"a-priori.physics","en":"a priori","ur":"قبلی","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-12-30T13:58:33.000Z"},
+{"id":"a-priori.physics","en":"a priori","ur":"قبل تجربی / قبلی","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-12-30T14:19:05.000Z","flag":true},
 {"id":"arbitrarily-large.mathematics","en":"arbitrarily large","ur":"کسی بھی بڑے عدد سے زیادہ بڑا","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:37:57.758Z","updated":"2026-12-30T13:58:33.000Z"},
 {"id":"arbitrary.mathematics-physics","en":"arbitrary","ur":"اختیاری","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-12-30T13:58:33.000Z"},
 {"id":"arbitrary-constant.mathematics","en":"arbitrary constant","ur":"اختیاری مستقل","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:37:57.758Z","updated":"2026-12-30T13:58:33.000Z"},

@@ -125,6 +125,7 @@
 {"id":"cmrr.mathematics","en":"CMRR","ur":"مشترکہ اشارہ رد کرنے کی صلاحیت","fields":["Mathematics"],"note":"Common-mode rejection ratio.","by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:03:15.000Z"},
 {"id":"coaxial-cable.mathematics","en":"coaxial cable","ur":"ہمہ محوری تار","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"cobalt.mathematics","en":"cobalt","ur":"کوبالٹ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T10:02:51.475Z"},
+{"id":"cobweb-diagram.mathematics","en":"cobweb diagram","ur":"مکڑی کا جالا","fields":["Mathematics"],"note":"For iterations x(n+1) = g(x(n)).","by":"aasem","added":"2026-12-30T14:19:05.000Z","updated":"2026-12-30T14:19:05.000Z"},
 {"id":"code.physics","en":"code","ur":"رمز","fields":["Physics"],"note":"Plural: رموز.","by":"aasem","added":"2026-11-10T09:49:08.266Z","updated":"2026-12-30T14:03:15.000Z"},
 {"id":"coding.mathematics","en":"coding","ur":"رمز نویسی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"codomain.mathematics","en":"codomain","ur":"ہدفی سیٹ","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:03:15.000Z","updated":"2026-12-30T14:03:15.000Z"},
