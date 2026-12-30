@@ -82,7 +82,7 @@ About 2,900 terms were imported from the team spreadsheet `english_to_urdu_words
 
 ### Clean-up (December 2026)
 
-Every letter was gone through once. Everyday words, place names, people's names and long example sentences were removed. Wrong renderings were corrected and notes were shortened to plurals, short definitions and the Pakistani matric textbook term where it differs. About 700 terms used in the riyazi mathematics books were added. All old flags were removed; a term is now flagged only when its Urdu field holds two alternatives.
+Every letter was gone through once. Everyday words, place names, people's names and long example sentences were removed. Wrong renderings were corrected and notes were shortened to plurals, short definitions and the Pakistani matric textbook term where it differs. About 600 terms used in the riyazi mathematics books were added. All old flags were removed; a term is now flagged only when its Urdu field holds two alternatives.
 
 Conventions kept throughout: a series is سلسلہ and a sequence is تسلسل; a set is سیٹ; an ion is آئن; absorption is انجذاب; a derivative is مشتق (with تفرق flagged as the alternative); integral and integration keep تکمل with تکامل flagged as the alternative.
 
