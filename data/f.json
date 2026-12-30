@@ -65,6 +65,7 @@
 {"id":"first-order-perturbation-theory.physics","en":"first-order perturbation theory","ur":"رتبۂ اول نظریۂ اضطراب","fields":["Physics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-12-30T14:06:56.000Z"},
 {"id":"first-principles.mathematics","en":"first principles","ur":"بنیادی اصول","fields":["Mathematics"],"note":"As in differentiation from first principles.","by":"aasem","added":"2026-12-30T14:06:56.000Z","updated":"2026-12-30T14:06:56.000Z"},
 {"id":"fission.mathematics","en":"fission","ur":"انشقاق","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
+{"id":"five-number-summary.mathematics","en":"five-number summary","ur":"پانچ اعداد کا خلاصہ","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T16:00:26.000Z","updated":"2026-12-30T16:00:26.000Z"},
 {"id":"fixed.mathematics","en":"fixed","ur":"مقررہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:06:56.000Z"},
 {"id":"fixed-point.mathematics","en":"fixed point","ur":"مقررہ نقطہ","fields":["Mathematics"],"note":"e.g. of a linear fractional transformation.","by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-11-10T09:51:14.679Z"},
 {"id":"fixed-point-system.mathematics","en":"fixed-point system","ur":"مقررہ نقطہ نظام","fields":["Mathematics"],"note":"Number representation.","by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-11-10T09:51:14.679Z"},

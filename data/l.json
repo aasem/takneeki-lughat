@@ -111,6 +111,7 @@
 {"id":"linear-transformation.mathematics","en":"linear transformation","ur":"خطی تبادلہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-12-30T14:11:20.000Z"},
 {"id":"line-charge-density.mathematics","en":"line charge density","ur":"لکیری کثافتِ بار","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:11:20.000Z"},
 {"id":"line-current.mathematics","en":"line current","ur":"تار کی برقی رو","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-12-30T14:11:20.000Z"},
+{"id":"line-graph.mathematics","en":"line graph","ur":"لکیری ترسیم","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T16:00:26.000Z","updated":"2026-12-30T16:00:26.000Z"},
 {"id":"line-integral.mathematics","en":"line integral","ur":"لکیری تکمل / خطی تکمل","fields":["Mathematics"],"note":"خطی also means linear.","by":"aasem","added":"2026-11-10T09:52:36.987Z","updated":"2026-12-30T14:11:20.000Z","flag":true},
 {"id":"line-of-best-fit.mathematics","en":"line of best fit","ur":"بہترین موزوں خط","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:11:20.000Z","updated":"2026-12-30T14:11:20.000Z"},
 {"id":"line-of-centres.mathematics-physics","en":"line of centres","ur":"مراکز کی لکیر","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-12-30T14:11:20.000Z","updated":"2026-12-30T14:11:20.000Z"},

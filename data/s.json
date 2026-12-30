@@ -286,6 +286,7 @@
 {"id":"steel.mathematics","en":"steel","ur":"فولاد","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:57:56.870Z","updated":"2026-11-10T09:57:56.870Z"},
 {"id":"stefan-boltzmann-formula.physics","en":"Stefan-Boltzmann formula","ur":"سٹیفن و بولٹزمن کلیہ","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T08:52:19.802Z"},
 {"id":"steiner-s-theorem.mathematics","en":"Steiner's theorem","ur":"سٹائنر کا مسئلہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:57:56.870Z","updated":"2026-12-30T14:19:05.000Z"},
+{"id":"stem-and-leaf-diagram.mathematics","en":"stem-and-leaf diagram","ur":"تنا اور پتا شکل","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T16:00:26.000Z","updated":"2026-12-30T16:00:26.000Z"},
 {"id":"stem-stem-and-leaf-diagram.mathematics","en":"stem (stem-and-leaf diagram)","ur":"تنا","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:19:05.000Z","updated":"2026-12-30T14:19:05.000Z"},
 {"id":"step-function.mathematics","en":"step function","ur":"سیڑھی تفاعل","fields":["Mathematics"],"note":"Unit step function: اکائی سیڑھی تفاعل.","by":"aasem","added":"2026-11-10T09:57:56.870Z","updated":"2026-12-30T14:19:05.000Z"},
 {"id":"step-length.mathematics","en":"step length","ur":"قدم کی لمبائی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:19:05.000Z"},
