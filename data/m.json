@@ -179,6 +179,5 @@
 {"id":"mutual-flux-linkage.mathematics","en":"mutual flux linkage","ur":"مشترکہ ارتباطِ بہاؤ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"mutual-inductance.mathematics","en":"mutual inductance","ur":"مشترکہ امالہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"mutually-exclusive.mathematics","en":"mutually exclusive","ur":"باہم خارج / باہمی بلا شرکت","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-12-30T14:12:28.000Z","flag":true},
-{"id":"mutually-orthogonal.mathematics-physics","en":"mutually orthogonal","ur":"باہم عمودی","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-12-30T14:12:28.000Z"},
-{"id":"witch-of-agnesi.mathematics","en":"witch of Agnesi","ur":"اگنیسی کی چڑیل","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:12:28.000Z"}
+{"id":"mutually-orthogonal.mathematics-physics","en":"mutually orthogonal","ur":"باہم عمودی","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-12-30T14:12:28.000Z"}
 ]
