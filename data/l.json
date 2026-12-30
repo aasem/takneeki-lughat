@@ -162,7 +162,7 @@
 {"id":"lower-confidence-limit.mathematics","en":"lower confidence limit","ur":"زیریں حدِ اعتماد","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:49:08.266Z","updated":"2026-12-30T14:11:20.000Z"},
 {"id":"lowering-operator.mathematics","en":"lowering operator","ur":"عاملِ تقلیل","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-11-10T09:55:39.922Z"},
 {"id":"lower-limit.mathematics","en":"lower limit","ur":"زیریں حد","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T09:54:08.559Z"},
-{"id":"lower-quartile.mathematics","en":"lower quartile","ur":"نچلا ربعیہ / نچلی چوتھائی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-12-30T14:11:20.000Z","flag":true},
+{"id":"lower-quartile.mathematics","en":"lower quartile","ur":"نچلا چوتھائیہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-12-30T14:30:55.000Z"},
 {"id":"lower-triangular-matrix.mathematics","en":"lower triangular matrix","ur":"نچلا تکونی قالب","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-11-10T09:59:16.081Z"},
 {"id":"low-pass-filter.mathematics","en":"low-pass filter","ur":"پست گزار چھلنی / پست گزار فلٹر","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-12-30T14:11:20.000Z","flag":true},
 {"id":"low-state.mathematics","en":"low state","ur":"پست حال","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:57:56.870Z","updated":"2026-11-10T09:59:16.081Z"},

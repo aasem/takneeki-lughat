@@ -27,7 +27,7 @@
 {"id":"quark.physics","en":"quark","ur":"کوارک","fields":["Physics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-12-30T14:17:12.000Z"},
 {"id":"quarter-wave-matching.mathematics","en":"quarter-wave matching","ur":"چوتھائی طولِ موج کی ترکیب","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-12-30T14:17:12.000Z"},
 {"id":"quartic.mathematics","en":"quartic","ur":"چو درجی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T09:51:14.679Z"},
-{"id":"quartile.mathematics","en":"quartile","ur":"ربعیہ","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:17:12.000Z","updated":"2026-12-30T14:17:12.000Z"},
+{"id":"quartile.mathematics","en":"quartile","ur":"چوتھائیہ","fields":["Mathematics"],"note":"Plural: چوتھائیے.","by":"aasem","added":"2026-12-30T14:17:12.000Z","updated":"2026-12-30T14:30:55.000Z"},
 {"id":"quartz.mathematics","en":"quartz","ur":"کوارٹز","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:17:12.000Z"},
 {"id":"quasilinear.mathematics","en":"quasilinear","ur":"بظاہر خطی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"quotient.mathematics","en":"quotient","ur":"خارج قسمت / حاصلِ تقسیم","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-12-30T14:17:12.000Z","flag":true},
