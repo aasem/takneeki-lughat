@@ -59,6 +59,7 @@
 {"id":"independent-current-source.mathematics","en":"independent current source","ur":"غیر تابع منبعِ رو","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:57:56.870Z","updated":"2026-11-10T09:57:56.870Z"},
 {"id":"independent-event.mathematics","en":"independent event","ur":"غیر تابع وقوعہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-12-30T14:09:40.000Z"},
 {"id":"independent-events-or-variables.mathematics","en":"independent (events or variables)","ur":"آزاد","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:09:40.000Z","updated":"2026-12-30T14:09:40.000Z"},
+{"id":"independent-of-axioms.mathematics","en":"independent (of axioms)","ur":"آزاد","fields":["Mathematics"],"note":"Book 7, 5.6: neither provable nor refutable from the axioms","by":"aasem","added":"2026-12-31T06:58:49.000Z","updated":"2026-12-31T06:58:49.000Z"},
 {"id":"independent-of-path.mathematics","en":"independent of path","ur":"راہ سے آزاد","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-12-30T14:09:40.000Z"},
 {"id":"independent-set.mathematics","en":"independent set","ur":"غیر تابع سیٹ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-12-30T14:09:40.000Z"},
 {"id":"independent-variable.mathematics","en":"independent variable","ur":"غیر تابع متغیر","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-12-30T14:09:40.000Z"},
