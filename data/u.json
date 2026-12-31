@@ -49,5 +49,6 @@
 {"id":"upper-triangular-matrix.mathematics","en":"upper triangular matrix","ur":"بالائی تکونی قالب","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-11-10T09:59:16.081Z"},
 {"id":"uranium.mathematics","en":"uranium","ur":"یورینیم","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"uranus-planet.physics","en":"Uranus (planet)","ur":"یورانس","fields":["Physics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:21:08.000Z"},
+{"id":"utilisation.mathematics","en":"utilisation","ur":"استعمال","fields":["Mathematics"],"note":"Of a queue: the busy fraction of time.","by":"aasem","added":"2026-12-31T04:28:52.000Z","updated":"2026-12-31T04:28:52.000Z"},
 {"id":"utility.mathematics","en":"utility","ur":"افادیت","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:21:08.000Z","updated":"2026-12-30T14:21:08.000Z"}
 ]
