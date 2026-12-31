@@ -225,6 +225,7 @@
 {"id":"area-under-the-curve.mathematics","en":"area under the curve","ur":"رقبہ زیرِ منحنی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-11-10T09:59:16.081Z"},
 {"id":"argand-diagram.mathematics","en":"Argand diagram","ur":"آرگنڈ شکل","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T13:58:33.000Z","updated":"2026-12-30T13:58:33.000Z"},
 {"id":"argon.physics","en":"argon","ur":"آرگن","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T08:52:19.802Z"},
+{"id":"argument-logic.mathematics","en":"argument (logic)","ur":"حجت","fields":["Mathematics"],"note":"Book 7, 1.1: an inference from known assents to an unknown one","by":"aasem","added":"2026-12-31T05:44:35.000Z","updated":"2026-12-31T05:44:35.000Z"},
 {"id":"argument-of-a-complex-number.mathematics","en":"argument (of a complex number)","ur":"زاویہ","fields":["Mathematics"],"note":"The angle θ in r(cos θ + i sin θ).","by":"aasem","added":"2026-12-30T13:58:33.000Z","updated":"2026-12-30T13:58:33.000Z"},
 {"id":"argument-of-a-function.mathematics","en":"argument (of a function)","ur":"دلیل","fields":["Mathematics"],"note":"The argument of f(ωt + a) is ωt + a.","by":"aasem","added":"2026-11-10T09:37:57.758Z","updated":"2026-11-10T09:37:57.758Z"},
 {"id":"arithmetic.mathematics","en":"arithmetic","ur":"حساب","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:37:57.758Z","updated":"2026-12-30T13:58:33.000Z"},

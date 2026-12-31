@@ -22,6 +22,7 @@
 {"id":"generator-of-translations-in-space-quantum-mech.physics","en":"generator of translations in space (quantum mech)","ur":"فضا میں انتقال کا پیداکار","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T08:52:19.802Z"},
 {"id":"generator-of-translations-in-time-quantum-mech.physics","en":"generator of translations in time (quantum mech)","ur":"وقت میں انتقال کا پیداکار","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T08:52:19.802Z"},
 {"id":"genetics.mathematics","en":"genetics","ur":"جینیات","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
+{"id":"genus.mathematics","en":"genus","ur":"جنس","fields":["Mathematics"],"note":"Book 7, 1.2","by":"aasem","added":"2026-12-31T05:44:35.000Z","updated":"2026-12-31T05:44:35.000Z"},
 {"id":"genus-logic.mathematics","en":"genus (logic)","ur":"جنس","fields":["Mathematics"],"note":"One of the five universals.","by":"aasem","added":"2026-12-30T14:08:01.000Z","updated":"2026-12-30T14:08:01.000Z"},
 {"id":"geology.mathematics","en":"geology","ur":"ارضیات","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"geometrical.mathematics","en":"geometrical","ur":"ہندسی / جیومیٹریائی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:52:36.987Z","updated":"2026-12-30T14:08:01.000Z","flag":true},

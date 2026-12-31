@@ -135,6 +135,7 @@
 {"id":"relative-permittivity.mathematics","en":"relative permittivity","ur":"نسبتی برقی مستقل","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-12-30T14:17:12.000Z"},
 {"id":"relative-position.mathematics","en":"relative position","ur":"باہمی مقام","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:56:28.772Z","updated":"2026-12-30T14:17:12.000Z"},
 {"id":"relative-rank.mathematics","en":"relative rank","ur":"نسبتی درجہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:56:28.772Z","updated":"2026-12-30T14:17:12.000Z"},
+{"id":"relative-species.mathematics","en":"relative species","ur":"نوعِ اضافی","fields":["Mathematics"],"note":"Book 7, 1.2","by":"aasem","added":"2026-12-31T05:44:35.000Z","updated":"2026-12-31T05:44:35.000Z"},
 {"id":"relativistic.mathematics-physics","en":"relativistic","ur":"اضافیتی","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T09:56:28.772Z"},
 {"id":"relativistic-correction.physics","en":"relativistic correction","ur":"اضافیتی تصحیح","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T08:52:19.802Z"},
 {"id":"relativity.mathematics-physics","en":"relativity","ur":"اضافیت","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-11-10T09:56:28.772Z","updated":"2026-11-10T09:56:28.772Z"},

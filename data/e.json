@@ -160,6 +160,7 @@
 {"id":"expected-value.mathematics","en":"expected value","ur":"متوقع قدر","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:06:02.000Z","updated":"2026-12-30T14:06:02.000Z"},
 {"id":"experiment.mathematics","en":"experiment","ur":"تجربہ","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:06:02.000Z","updated":"2026-12-30T14:06:02.000Z"},
 {"id":"experimental-error.mathematics","en":"experimental error","ur":"تجربی خلل","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-11-10T09:51:14.679Z"},
+{"id":"explanatory-phrase.mathematics","en":"explanatory phrase","ur":"قولِ شارح","fields":["Mathematics"],"note":"Book 7, 1.1: the madrasa name for a definition","by":"aasem","added":"2026-12-31T05:44:35.000Z","updated":"2026-12-31T05:44:35.000Z"},
 {"id":"explicit.mathematics","en":"explicit","ur":"صریح","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:06:02.000Z","updated":"2026-12-30T14:06:02.000Z"},
 {"id":"explicit-function.mathematics","en":"explicit function","ur":"صریح تفاعل","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"explicit-integration.physics","en":"explicit integration","ur":"صریح تکمل","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T08:52:19.802Z"},

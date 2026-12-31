@@ -154,6 +154,7 @@
 {"id":"monster-barring.mathematics","en":"monster-barring","ur":"عفریت کو روکنا","fields":["Mathematics"],"note":"Lakatos's term.","by":"aasem","added":"2026-12-30T14:12:28.000Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"monte-carlo-algorithm.mathematics","en":"Monte Carlo algorithm","ur":"مونٹی کارلو الگورتھم","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:12:28.000Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"mood-of-a-syllogism.mathematics","en":"mood (of a syllogism)","ur":"ضرب","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:12:28.000Z","updated":"2026-12-30T14:12:28.000Z"},
+{"id":"mood-syllogism.mathematics","en":"mood (syllogism)","ur":"ضرب","fields":["Mathematics"],"note":"Book 7, 1.6","by":"aasem","added":"2026-12-31T05:44:35.000Z","updated":"2026-12-31T05:44:35.000Z"},
 {"id":"most-significant-bit-msb.mathematics","en":"most significant bit (MSB)","ur":"بلند تر رتبی بِٹ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-11-10T09:54:08.559Z"},
 {"id":"multinomial-coefficient.mathematics","en":"multinomial coefficient","ur":"کثیر رکنی عددی سر","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:12:28.000Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"multinomial-distribution.mathematics","en":"multinomial distribution","ur":"متعدد رکنی تقسیم","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:51:14.679Z","updated":"2026-11-10T09:51:14.679Z"},
