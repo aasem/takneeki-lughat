@@ -30,6 +30,7 @@
 {"id":"behavior.mathematics","en":"behavior","ur":"رویہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:49:08.266Z","updated":"2026-11-10T09:49:08.266Z"},
 {"id":"bell-curve.mathematics","en":"bell curve","ur":"گھنٹی نما منحنی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:49:08.266Z","updated":"2026-12-30T14:00:05.000Z"},
 {"id":"bending-moment.mathematics","en":"bending moment","ur":"خماؤ کا معیارِ اثر","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:00:05.000Z"},
+{"id":"benford-s-law.mathematics","en":"Benford's law","ur":"بینفورڈ کا قانون","fields":["Mathematics"],"note":"First-digit law: P(d) = log₁₀(1 + 1/d).","by":"aasem","added":"2026-12-31T02:56:52.000Z","updated":"2026-12-31T02:56:52.000Z"},
 {"id":"benzene.mathematics","en":"benzene","ur":"بینزین","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:00:05.000Z"},
 {"id":"berry-s-phase.physics","en":"Berry’s phase","ur":"بیری کا دور","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-12-30T14:22:06.000Z"},
 {"id":"beryllium.physics","en":"beryllium","ur":"بیریلیم","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T08:52:19.802Z"},

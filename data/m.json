@@ -71,6 +71,7 @@
 {"id":"mega.mathematics","en":"mega-","ur":"میگا","fields":["Mathematics"],"note":"SI prefix, ×10⁶.","by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"membrane.mathematics","en":"membrane","ur":"جھلی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"memory.mathematics","en":"memory","ur":"حافظہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-11-10T09:54:08.559Z"},
+{"id":"memorylessness.mathematics","en":"memorylessness","ur":"بے یادداشتی","fields":["Mathematics"],"note":"P(X > s + t, given X > s) = P(X > t). Holds for the geometric and exponential distributions.","by":"aasem","added":"2026-12-31T02:56:52.000Z","updated":"2026-12-31T02:57:02.000Z"},
 {"id":"mercury-planet.mathematics","en":"Mercury (planet)","ur":"عطارد","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-11-10T09:54:08.559Z"},
 {"id":"meridian.mathematics","en":"meridian","ur":"نصف النہار","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"meromorphic.mathematics","en":"meromorphic","ur":"جزوی شکلہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-11-10T09:54:08.559Z"},

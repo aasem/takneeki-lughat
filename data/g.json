@@ -25,6 +25,7 @@
 {"id":"genus-logic.mathematics","en":"genus (logic)","ur":"جنس","fields":["Mathematics"],"note":"One of the five universals.","by":"aasem","added":"2026-12-30T14:08:01.000Z","updated":"2026-12-30T14:08:01.000Z"},
 {"id":"geology.mathematics","en":"geology","ur":"ارضیات","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"geometrical.mathematics","en":"geometrical","ur":"ہندسی / جیومیٹریائی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:52:36.987Z","updated":"2026-12-30T14:08:01.000Z","flag":true},
+{"id":"geometric-distribution.mathematics","en":"geometric distribution","ur":"ہندسی تقسیم","fields":["Mathematics"],"note":"Number of trials up to and including the first success.","by":"aasem","added":"2026-12-31T02:56:52.000Z","updated":"2026-12-31T02:56:52.000Z"},
 {"id":"geometric-mean.mathematics","en":"geometric mean","ur":"ہندسی اوسط / ہندسی وسط","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:52:36.987Z","updated":"2026-12-30T14:08:01.000Z","flag":true},
 {"id":"geometric-multiplicity.mathematics","en":"geometric multiplicity","ur":"جیومیٹریائی کثرت","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"geometric-phase.physics","en":"geometric phase","ur":"جیومیٹریائی ہیّت","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-11-10T08:52:19.802Z"},
