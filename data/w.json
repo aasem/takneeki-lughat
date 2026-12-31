@@ -1,4 +1,5 @@
 [
+{"id":"wang-tile.mathematics","en":"Wang tile","ur":"وانگ ٹائل","fields":["Mathematics"],"note":"Square tile with coloured edges. Whether a finite set tiles the plane is undecidable (Berger 1966).","by":"aasem","added":"2026-12-31T07:19:28.000Z","updated":"2026-12-31T07:19:28.000Z"},
 {"id":"washer-method.mathematics","en":"washer method","ur":"چھلے کا طریقہ","fields":["Mathematics"],"note":"Volumes of revolution.","by":"aasem","added":"2026-12-30T14:21:08.000Z","updated":"2026-12-30T14:21:08.000Z"},
 {"id":"water-clock.mathematics-physics","en":"water clock","ur":"آبی گھڑی","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-12-30T14:21:08.000Z","updated":"2026-12-30T14:21:08.000Z"},
 {"id":"water-turbine.mathematics","en":"water turbine","ur":"چرخاب","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-11-10T09:59:16.081Z"},
