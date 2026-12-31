@@ -36,6 +36,7 @@
 {"id":"universal-negation.mathematics","en":"universal negation","ur":"سلبِ کلی","fields":["Mathematics"],"note":"Book 7, 1.4: \"no S is P\"","by":"aasem","added":"2026-12-31T05:44:46.000Z","updated":"2026-12-31T05:44:46.000Z"},
 {"id":"universal-proposition.mathematics","en":"universal proposition","ur":"کلیہ","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:21:08.000Z","updated":"2026-12-30T14:21:08.000Z"},
 {"id":"universal-set.mathematics","en":"universal set","ur":"عالمگیر سیٹ","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:21:08.000Z","updated":"2026-12-30T14:21:08.000Z"},
+{"id":"universe-of-a-structure.mathematics","en":"universe (of a structure)","ur":"دائرہ","fields":["Mathematics"],"note":"Book 7, 4.2: the set a structure is built on","by":"aasem","added":"2026-12-31T06:32:59.000Z","updated":"2026-12-31T06:32:59.000Z"},
 {"id":"unloaded.mathematics","en":"unloaded","ur":"بے بار","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-11-10T09:54:08.559Z"},
 {"id":"unoccupied-state.physics","en":"unoccupied state","ur":"غیر آباد حال","fields":["Physics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-11-10T09:55:39.922Z"},
 {"id":"unperturbed.physics","en":"unperturbed","ur":"غیر مضطرب","fields":["Physics"],"by":"aasem","added":"2026-11-10T09:55:39.922Z","updated":"2026-11-10T09:55:39.922Z"},

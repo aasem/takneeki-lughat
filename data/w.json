@@ -37,6 +37,7 @@
 {"id":"wireless.mathematics","en":"wireless","ur":"بے تار","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"witch-of-agnesi.mathematics","en":"witch of Agnesi","ur":"اگنیسی کی چڑیل","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"without-loss-of-generality.mathematics","en":"without loss of generality","ur":"عمومیت کھوئے بغیر","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:52:36.987Z","updated":"2026-11-10T09:52:36.987Z"},
+{"id":"witness-henkin.mathematics","en":"witness (Henkin)","ur":"گواہ","fields":["Mathematics"],"note":"Book 7, 4.5: a new constant naming something that exists","by":"aasem","added":"2026-12-31T06:32:59.000Z","updated":"2026-12-31T06:32:59.000Z"},
 {"id":"wkb-approximation.physics","en":"WKB approximation","ur":"ونٹزل کرامرس برلوان تخمین","fields":["Physics"],"note":"Wentzel, Kramers, Brillouin.","by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-11-10T09:59:16.081Z"},
 {"id":"work.mathematics-physics","en":"work","ur":"کام","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-12-30T14:21:08.000Z","updated":"2026-12-30T14:21:08.000Z"},
 {"id":"work-done.mathematics","en":"work done","ur":"کیا گیا کام","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:21:08.000Z"},

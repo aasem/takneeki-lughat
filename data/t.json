@@ -15,6 +15,7 @@
 {"id":"target-value.mathematics-physics","en":"target value","ur":"مطلوبہ قیمت","fields":["Physics","Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-11-10T09:59:16.081Z"},
 {"id":"tautochrone.mathematics","en":"tautochrone","ur":"یک زمانی منحنی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-12-30T14:20:17.000Z"},
 {"id":"tautological-consequence.mathematics","en":"tautological consequence","ur":"منطقی نتیجہ","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:20:17.000Z","updated":"2026-12-30T14:20:17.000Z"},
+{"id":"tautologically-equivalent.mathematics","en":"tautologically equivalent","ur":"منطقی طور پر برابر","fields":["Mathematics"],"note":"Book 7, 3.2: true under exactly the same truth assignments","by":"aasem","added":"2026-12-31T06:32:59.000Z","updated":"2026-12-31T06:32:59.000Z"},
 {"id":"tautology.mathematics","en":"tautology","ur":"ہمیشہ سچ","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:20:17.000Z","updated":"2026-12-30T14:20:17.000Z"},
 {"id":"taylor-series.mathematics","en":"Taylor series","ur":"ٹیلر سلسلہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-12-30T14:20:17.000Z"},
 {"id":"t-distribution.mathematics","en":"t-distribution","ur":"t تقسیم","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:20:17.000Z","updated":"2026-12-30T14:20:17.000Z"},

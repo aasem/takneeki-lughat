@@ -122,6 +122,7 @@
 {"id":"model.mathematics-physics","en":"model","ur":"نمونہ / ماڈل","fields":["Physics","Mathematics"],"note":"نمونہ also means a sample.","by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-12-30T14:12:28.000Z","flag":true},
 {"id":"modelling.mathematics","en":"modelling","ur":"نمونہ سازی","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"modelling-cycle.mathematics","en":"modelling cycle","ur":"نمونے کا چکر","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T14:12:28.000Z","updated":"2026-12-30T14:12:28.000Z"},
+{"id":"model-logic.mathematics","en":"model (logic)","ur":"ماڈل","fields":["Mathematics"],"note":"Book 7, 4.3: a structure in which every sentence of a theory is true. نمونہ is kept for a statistical sample.","by":"aasem","added":"2026-12-31T06:32:59.000Z","updated":"2026-12-31T06:32:59.000Z"},
 {"id":"mode-of-operation.mathematics","en":"mode of operation","ur":"طریقِ کار","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-12-30T14:12:28.000Z"},
 {"id":"mode-statistics.mathematics","en":"mode (statistics)","ur":"عادہ","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-11-10T09:54:08.559Z"},
 {"id":"mode-waves.physics","en":"mode (waves)","ur":"انداز","fields":["Physics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-11-10T09:54:08.559Z"},

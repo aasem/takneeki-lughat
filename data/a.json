@@ -241,6 +241,7 @@
 {"id":"asic.mathematics","en":"ASIC","ur":"خصوصی استعمال کا مخلوط دور","fields":["Mathematics"],"note":"Application-specific integrated circuit.","by":"aasem","added":"2026-11-10T09:37:57.758Z","updated":"2026-12-30T13:58:33.000Z"},
 {"id":"aspect-ratio.mathematics","en":"aspect ratio","ur":"ابعادی نسبت","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"assent.mathematics","en":"assent","ur":"تصدیق","fields":["Mathematics"],"note":"Logic: judging a proposition true; paired with تصور (conception).","by":"aasem","added":"2026-12-30T13:58:33.000Z","updated":"2026-12-30T13:58:33.000Z"},
+{"id":"assignment-of-variables.mathematics","en":"assignment (of variables)","ur":"تفویض","fields":["Mathematics"],"note":"Book 7, 4.2","by":"aasem","added":"2026-12-31T06:32:59.000Z","updated":"2026-12-31T06:32:59.000Z"},
 {"id":"assignment-truth-assignment.mathematics","en":"assignment (truth assignment)","ur":"تفویض","fields":["Mathematics"],"by":"aasem","added":"2026-12-30T13:58:33.000Z","updated":"2026-12-30T13:58:33.000Z"},
 {"id":"associated-laguerre-polynomial.physics","en":"associated Laguerre polynomial","ur":"شریک لاگیغ کثیر رکنی","fields":["Physics"],"by":"aasem","added":"2026-11-10T09:54:08.559Z","updated":"2026-11-10T09:54:08.559Z"},
 {"id":"associated-legendre-function.mathematics","en":"associated Legendre function","ur":"شریک لیژانڈر تفاعل","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:37:57.758Z","updated":"2026-11-10T09:54:08.559Z"},

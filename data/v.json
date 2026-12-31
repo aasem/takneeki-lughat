@@ -3,6 +3,7 @@
 {"id":"valence-electron.physics","en":"valence electron","ur":"گرفتی الیکٹران","fields":["Physics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-11-10T09:59:16.081Z"},
 {"id":"valency.mathematics","en":"valency","ur":"کیمیائی گرفت","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-11-10T03:04:48.789Z"},
 {"id":"valid.mathematics","en":"valid","ur":"درست","fields":["Mathematics"],"note":"Of an argument.","by":"aasem","added":"2026-11-10T03:04:48.789Z","updated":"2026-12-30T14:21:08.000Z"},
+{"id":"valid-sentence.mathematics","en":"valid (sentence)","ur":"عالمگیر صحیح","fields":["Mathematics"],"note":"Book 7, 4.2: true in every structure","by":"aasem","added":"2026-12-31T06:32:59.000Z","updated":"2026-12-31T06:32:59.000Z"},
 {"id":"value.mathematics","en":"value","ur":"قیمت","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-11-10T09:59:16.081Z"},
 {"id":"van-der-pol-equation.mathematics","en":"van der Pol equation","ur":"ون در پول مساوات","fields":["Mathematics"],"by":"aasem","added":"2026-11-10T09:59:16.081Z","updated":"2026-12-30T14:21:08.000Z"},
 {"id":"van-der-waals-interaction.physics","en":"Van der Waals interaction","ur":"ون ڈر والز تعامل","fields":["Physics"],"by":"aasem","added":"2026-11-10T08:52:19.802Z","updated":"2026-12-30T14:21:08.000Z"},
